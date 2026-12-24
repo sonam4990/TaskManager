@@ -15,3 +15,4 @@ A Task Management REST API built using FastAPI with modular architecture.
 ## Run the Project
 pip install fastapi uvicorn
 python -m uvicorn main:app --reload
+Updated by adizz26
